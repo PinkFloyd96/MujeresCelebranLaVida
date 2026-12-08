@@ -1,5 +1,7 @@
 # Mujeres Celebran la Vida
 
+Mujeres Celebran la Vida es una aplicación de gestión de inventario desarrollada para facilitar el control de artículos, stock, donaciones, entregas, préstamos, devoluciones y movimientos, manteniendo la trazabilidad de los recursos de la organización.
+
 Sistema de gestión de inventario, donaciones, préstamos, devoluciones, entregas y reservas de la ONG.
 
 - `desktop/`: interfaz JavaFX (JDK 21, JavaFX 21.0.2, Maven).
