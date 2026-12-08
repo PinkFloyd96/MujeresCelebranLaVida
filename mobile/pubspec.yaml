@@ -1,0 +1,25 @@
+name: mujeres_celebran_la_vida
+description: Inventario, donaciones y trazabilidad de Mujeres Celebran la Vida.
+publish_to: 'none'
+version: 2.0.0+2
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  shared_preferences: ^2.2.3
+  image_picker: ^1.1.2
+  pdf: ^3.11.1
+  printing: ^5.13.4
+  share_plus: ^10.1.4
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/logo.png

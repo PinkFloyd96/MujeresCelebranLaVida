@@ -1,0 +1,808 @@
+REQUERIMIENTOS FUNCIONALES
+Aplicación de gestión de inventario, stock, recepción y préstamos
+Mujeres Celebran la Vida
+1. OBJETIVO GENERAL
+La aplicación tendrá como finalidad facilitar y ordenar la gestión de los bienes, donaciones y materiales que recibe y administra la ONG, permitiendo contar con un sistema sencillo, seguro y trazable para el control de inventario y stock.
+
+El sistema deberá permitir conocer en todo momento qué bienes se encuentran disponibles, cuáles fueron recibidos, cuáles fueron entregados, prestados o devueltos, quién realizó cada movimiento y cuál es el saldo disponible.
+
+La herramienta deberá estar pensada para el funcionamiento de una organización social que recibe donaciones de diferentes características y posteriormente las distribuye entre personas, familias, instituciones u otras organizaciones que necesitan apoyo.
+
+2. PRINCIPALES NECESIDADES
+La aplicación deberá permitir:
+
+Registrar los bienes y artículos que ingresan a la ONG.
+Identificar claramente cada artículo o tipo de artículo.
+Registrar las donaciones recibidas y su procedencia.
+Mantener actualizado el stock disponible.
+Registrar entregas definitivas.
+Registrar préstamos.
+Registrar devoluciones.
+Conocer qué bienes están actualmente prestados.
+Identificar quién tiene cada bien prestado.
+Registrar movimientos de entrada y salida.
+Consultar el historial de cada artículo.
+Obtener reportes de stock y movimientos.
+Evitar pérdidas de información y duplicación de registros.
+3. MÓDULO DE INVENTARIO
+Cada artículo deberá contar con una ficha individual o registro que permita, según corresponda, ingresar:
+
+Código o número de inventario.
+Categoría.
+Descripción del artículo.
+Marca.
+Modelo.
+Número de serie, cuando exista.
+Estado de conservación.
+Cantidad.
+Ubicación física.
+Fecha de ingreso.
+Procedencia.
+Fotografía.
+Observaciones.
+Situación actual: disponible, prestado, entregado, en reparación, reservado, dado de baja u otra que corresponda.
+Para determinados bienes, especialmente muebles, electrodomésticos, equipamiento u otros artículos de valor, sería conveniente poder asignar un código único y consultar su historial.
+
+4. RECEPCIÓN DE DONACIONES
+La aplicación deberá contar con un módulo específico para registrar las donaciones recibidas.
+
+Cada recepción debería permitir registrar:
+
+Fecha.
+Donante o procedencia.
+Persona responsable de recibir.
+Tipo de donación.
+Detalle de los artículos recibidos.
+Cantidad.
+Estado de los artículos.
+Fotografías, cuando resulte conveniente.
+Observaciones.
+Una vez confirmada la recepción, el sistema deberá actualizar automáticamente el stock.
+
+También sería útil que una misma recepción pueda contener varios artículos diferentes, evitando tener que realizar un registro independiente para cada uno.
+
+5. CONTROL DE STOCK
+El sistema deberá mantener actualizado el stock en tiempo real.
+
+Se deberá poder consultar:
+
+Stock total.
+Stock disponible.
+Stock reservado.
+Stock prestado.
+Stock entregado.
+Artículos pendientes de devolución.
+Artículos en reparación o fuera de disponibilidad.
+La aplicación deberá impedir, o al menos advertir, cuando se intente registrar una salida superior al stock disponible.
+
+También sería importante contar con alertas para determinados artículos cuando el stock llegue a una cantidad mínima previamente establecida.
+
+6. ENTREGAS
+Deberá existir un módulo para registrar las entregas realizadas por la ONG.
+
+Cada entrega deberá permitir identificar:
+
+Fecha.
+Persona, familia, institución u organización receptora.
+Artículos entregados.
+Cantidad.
+Responsable de la entrega.
+Motivo o campaña, cuando corresponda.
+Observaciones.
+Comprobante o constancia, si corresponde.
+La entrega deberá generar automáticamente la disminución del stock.
+
+Sería conveniente poder consultar posteriormente el historial de entregas realizadas a una determinada persona, familia o institución.
+
+7. PRÉSTAMOS
+La aplicación deberá diferenciar claramente un préstamo de una entrega definitiva.
+
+Para cada préstamo se deberá registrar:
+
+Fecha de salida.
+Bien prestado.
+Código del bien, si corresponde.
+Persona o institución que recibe.
+Datos de contacto.
+Responsable de autorizar el préstamo.
+Fecha prevista de devolución.
+Condiciones u observaciones.
+Estado del préstamo.
+El artículo deberá pasar automáticamente a estado PRESTADO, sin desaparecer del inventario general.
+
+Esto permitirá conocer no solamente qué bienes tiene la ONG, sino también cuáles están temporalmente fuera de su sede y quién los tiene.
+
+8. DEVOLUCIONES
+Cuando un bien prestado sea devuelto, deberá registrarse:
+
+Fecha de devolución.
+Persona o institución que devuelve.
+Bien devuelto.
+Estado en que se recibe.
+Responsable de recibirlo.
+Observaciones.
+Fotografías, si fueran necesarias.
+Al registrar la devolución, el sistema deberá actualizar automáticamente el estado del artículo y volver a incorporarlo al stock disponible, salvo que haya quedado en reparación, deteriorado o en otra situación que impida su disponibilidad inmediata.
+
+9. SEGUIMIENTO DE PRÉSTAMOS PENDIENTES
+Sería importante contar con una pantalla específica donde puedan visualizarse todos los préstamos actualmente vigentes.
+
+Debería permitir identificar rápidamente:
+
+Quién tiene el bien.
+Qué bien tiene.
+Desde cuándo.
+Fecha prevista de devolución.
+Si la devolución está vencida.
+Datos de contacto.
+La aplicación podría generar alertas cuando se aproxime o se supere la fecha prevista de devolución.
+
+10. MOVIMIENTOS E HISTORIAL
+Cada modificación del stock debería quedar registrada.
+
+El sistema deberá permitir consultar el historial de movimientos de un artículo:
+
+Recepción → Stock → Préstamo/Entrega → Devolución → Nuevo estado
+
+Cada movimiento debería guardar fecha, usuario responsable, tipo de movimiento y observaciones.
+
+Esto permitirá mantener una verdadera trazabilidad de los bienes administrados por la ONG.
+
+11. BÚSQUEDA Y FILTROS
+La aplicación deberá contar con un buscador sencillo y rápido.
+
+Se debería poder buscar por:
+
+Código.
+Descripción.
+Categoría.
+Marca.
+Modelo.
+Número de serie.
+Donante.
+Persona o institución receptora.
+Estado.
+Ubicación.
+Fecha.
+Tipo de movimiento.
+También sería conveniente disponer de filtros combinados.
+
+12. UBICACIONES
+La aplicación debería permitir identificar dónde se encuentra físicamente cada artículo.
+
+Por ejemplo:
+
+Depósito.
+Salón.
+Oficina.
+Sector de ropa.
+Sector de muebles.
+Sector de electrodomésticos.
+Otro depósito.
+En poder de un tercero.
+Esto facilitará especialmente la localización física de los bienes.
+
+13. USUARIOS Y PERMISOS
+Deberá existir un sistema de usuarios con diferentes niveles de acceso.
+
+Por ejemplo:
+
+Administrador: acceso total y configuración del sistema.
+
+Responsable de inventario: alta y modificación de artículos, recepción, movimientos y stock.
+
+Usuario operativo: registro de entregas, préstamos y devoluciones.
+
+Consulta: acceso solamente a la información y reportes autorizados.
+
+Cada movimiento deberá quedar asociado al usuario que lo realizó.
+
+14. REPORTES
+La aplicación debería permitir generar reportes, preferentemente exportables a Excel o PDF.
+
+Como mínimo:
+
+Inventario general.
+Stock disponible.
+Inventario por categoría.
+Inventario por ubicación.
+Donaciones recibidas por período.
+Entregas realizadas por período.
+Préstamos vigentes.
+Préstamos vencidos.
+Devoluciones.
+Movimientos de stock.
+Historial de un artículo.
+Historial de entregas a una persona o institución.
+15. FOTOGRAFÍAS Y DOCUMENTACIÓN
+Sería conveniente que cada artículo pueda tener una o varias fotografías.
+
+También debería existir la posibilidad de adjuntar documentación relacionada con determinados bienes, cuando corresponda.
+
+Esto resulta especialmente útil para muebles, electrodomésticos, equipamiento, artículos identificables individualmente y bienes que tengan documentación de respaldo.
+
+16. CÓDIGOS QR O CÓDIGOS DE BARRAS
+Como posibilidad a futuro, sería muy útil que la aplicación permita generar un código QR para determinados bienes.
+
+Al escanearlo, debería poder accederse rápidamente a la ficha del artículo y conocer:
+
+Qué es.
+Estado.
+Ubicación.
+Historial.
+Si está disponible o prestado.
+Esto podría simplificar considerablemente los controles físicos de inventario.
+
+17. DASHBOARD INICIAL
+Al ingresar a la aplicación sería conveniente contar con un panel general que permita visualizar rápidamente la situación de la ONG.
+
+Por ejemplo:
+
+TOTAL DE ARTÍCULOS
+DISPONIBLES
+PRESTADOS
+RESERVADOS
+EN REPARACIÓN
+PRÉSTAMOS VENCIDOS
+DONACIONES RECIBIDAS
+ENTREGAS REALIZADAS
+
+La idea es que, con una sola mirada, se pueda conocer el estado general del inventario.
+
+18. CARACTERÍSTICA FUNDAMENTAL: SIMPLEZA
+La aplicación deberá ser intuitiva y sencilla de utilizar.
+
+No debe convertirse en una herramienta compleja que requiera conocimientos técnicos para registrar una donación, realizar una entrega o consultar un artículo.
+
+El objetivo es que cualquier integrante autorizado de la ONG pueda utilizarla con una capacitación mínima.
+
+19. TRAZABILIDAD Y TRANSPARENCIA
+Uno de los objetivos centrales del sistema será garantizar la trazabilidad de los bienes recibidos por la organización.
+
+Cada artículo deberá poder seguir su recorrido desde el momento en que ingresa a la ONG hasta su destino final, pasando por las diferentes situaciones que pueda atravesar.
+
+Esto permitirá fortalecer el orden interno, mejorar el control de las donaciones y contar con información clara ante consultas, balances internos o rendiciones.
+
+20. POSIBLES FUNCIONES PARA UNA SEGUNDA ETAPA
+Sin que necesariamente formen parte de la primera versión, sería interesante dejar prevista la posibilidad de incorporar posteriormente:
+
+Aplicación para celulares.
+Escaneo mediante código QR.
+Notificaciones automáticas.
+Recordatorios de préstamos próximos a vencer.
+Registro de campañas específicas.
+Estadísticas de donaciones y entregas.
+Gestión de beneficiarios.
+Firma digital de recepción.
+Generación automática de comprobantes.
+Historial fotográfico.
+Integración con otros sistemas.
+Copias de seguridad automáticas.
+21. OBJETIVO FINAL
+La aplicación debe convertirse en una herramienta de gestión cotidiana para Mujeres Celebran la Vida, permitiendo pasar de un control manual y disperso a un sistema organizado, trazable y accesible.
+
+La pregunta que el sistema debe poder responder en cualquier momento es:
+
+¿Qué tenemos, dónde está, quién lo tiene, cómo llegó, qué se hizo con él y qué queda disponible?
+
+Ese será el principal indicador de que la herramienta cumple con las necesidades de la organización.
+
+
+
+ESQUEMA DE REQUERIMIENTOS
+
+
+
+APP DE GESTIÓN DE INVENTARIO Y STOCK
+
+
+
+ONG Mujeres Celebran la Vida
+
+
+
+1. INVENTARIO
+
+
+
+¿Qué tenemos?
+
+
+
+- Alta de artículos
+
+- Código de identificación
+
+- Categoría
+
+- Descripción
+
+- Marca / modelo
+
+- Número de serie
+
+- Cantidad
+
+- Estado
+
+- Fotografía
+
+- Ubicación
+
+- Observaciones
+
+
+
+Estados posibles:
+
+Disponible | Reservado | Prestado | En reparación | Entregado | Baja
+
+
+
+---
+
+
+
+2. RECEPCIÓN
+
+
+
+¿Qué ingresó a la ONG?
+
+
+
+DONACIÓN → RECEPCIÓN → REGISTRO → STOCK
+
+
+
+Registrar:
+
+
+
+- Fecha
+
+- Donante / procedencia
+
+- Responsable que recibe
+
+- Artículos
+
+- Cantidades
+
+- Estado
+
+- Fotografías
+
+- Observaciones
+
+
+
+➡️ La recepción actualiza automáticamente el stock.
+
+
+
+---
+
+
+
+3. STOCK
+
+
+
+¿Cuánto tenemos disponible?
+
+
+
+Panel de control:
+
+
+
+- Total de artículos
+
+- Disponibles
+
+- Reservados
+
+- Prestados
+
+- En reparación
+
+- Stock mínimo
+
+- Alertas
+
+
+
+Búsqueda y filtros por:
+
+
+
+Categoría | Estado | Ubicación | Fecha | Donante | Artículo
+
+
+
+---
+
+
+
+4. SALIDAS
+
+
+
+Todo artículo que sale debe quedar registrado.
+
+
+
+STOCK → SALIDA
+
+
+
+Dos posibilidades:
+
+
+
+A. ENTREGA DEFINITIVA
+
+
+
+ONG → Persona / Familia / Institución
+
+
+
+Se registra:
+
+
+
+- Receptor
+
+- Fecha
+
+- Artículo
+
+- Cantidad
+
+- Responsable
+
+- Motivo / campaña
+
+- Observaciones
+
+
+
+➡️ Disminuye el stock.
+
+
+
+B. PRÉSTAMO
+
+
+
+ONG → Persona / Institución
+
+
+
+Se registra:
+
+
+
+- Receptor
+
+- Datos de contacto
+
+- Artículo
+
+- Código del bien
+
+- Fecha de préstamo
+
+- Fecha prevista de devolución
+
+- Responsable
+
+- Observaciones
+
+
+
+➡️ El artículo permanece en el inventario, pero cambia a estado PRESTADO.
+
+
+
+---
+
+
+
+5. DEVOLUCIONES
+
+
+
+PRÉSTAMO → DEVOLUCIÓN → CONTROL DEL ESTADO
+
+
+
+Registrar:
+
+
+
+- Fecha
+
+- Quién devuelve
+
+- Artículo
+
+- Estado al devolver
+
+- Responsable que recibe
+
+- Observaciones
+
+
+
+Luego:
+
+
+
+DEVUELTO + EN BUEN ESTADO → DISPONIBLE
+
+
+
+DEVUELTO + DAÑO → REPARACIÓN
+
+
+
+---
+
+
+
+6. CONTROL DE PRÉSTAMOS
+
+
+
+Pantalla específica:
+
+
+
+PRÉSTAMOS VIGENTES
+
+
+
+Mostrar:
+
+
+
+- Artículo
+
+- Código
+
+- Quién lo tiene
+
+- Fecha de salida
+
+- Fecha de devolución prevista
+
+- Estado
+
+- Días de atraso
+
+
+
+🔔 Alertas de préstamos próximos a vencer o vencidos.
+
+
+
+---
+
+
+
+7. TRAZABILIDAD
+
+
+
+Cada artículo debe tener un historial completo.
+
+
+
+INGRESA
+
+↓
+
+SE REGISTRA
+
+↓
+
+ENTRA AL STOCK
+
+↓
+
+SE RESERVA / ENTREGA / PRESTA
+
+↓
+
+SE DEVUELVE O SALE DEFINITIVAMENTE
+
+↓
+
+CAMBIA SU ESTADO
+
+
+
+En cualquier momento se debe poder saber:
+
+
+
+Qué es → dónde está → quién lo tiene → cómo ingresó → qué movimientos tuvo.
+
+
+
+---
+
+
+
+8. USUARIOS
+
+
+
+ADMINISTRADOR
+
+→ Control total
+
+
+
+RESPONSABLE DE INVENTARIO
+
+→ Inventario + recepción + movimientos
+
+
+
+USUARIO OPERATIVO
+
+→ Entregas + préstamos + devoluciones
+
+
+
+CONSULTA
+
+→ Visualización y reportes
+
+
+
+Cada movimiento debe quedar asociado al usuario que lo realizó.
+
+
+
+---
+
+
+
+9. REPORTES
+
+
+
+- Inventario general
+
+- Stock disponible
+
+- Stock por categoría
+
+- Stock por ubicación
+
+- Donaciones recibidas
+
+- Entregas realizadas
+
+- Préstamos vigentes
+
+- Préstamos vencidos
+
+- Devoluciones
+
+- Movimientos
+
+- Historial de artículos
+
+- Historial de entregas
+
+
+
+📄 Exportación a Excel / PDF.
+
+
+
+---
+
+
+
+10. FUNCIONES COMPLEMENTARIAS
+
+
+
+Fotografías
+
+Para identificar bienes.
+
+
+
+Código QR
+
+Para consultar rápidamente la ficha de un artículo.
+
+
+
+Notificaciones
+
+Para préstamos vencidos y stock mínimo.
+
+
+
+Copias de seguridad
+
+Para proteger la información.
+
+
+
+---
+
+
+
+FLUJO GENERAL DE LA APP
+
+
+
+DONACIÓN
+
+↓
+
+RECEPCIÓN
+
+↓
+
+REGISTRO
+
+↓
+
+INVENTARIO / STOCK
+
+↓
+
+┌───────────────┬────────────────┐
+
+↓ ↓
+
+ENTREGA PRÉSTAMO
+
+↓ ↓
+
+SALIDA DEFINITIVA DEVOLUCIÓN
+
+↓
+
+CONTROL DE ESTADO
+
+↓
+
+VUELVE A STOCK
+
+
+
+OBJETIVO
+
+
+
+Que la ONG pueda responder en segundos:
+
+
+
+«¿Qué tenemos?
+
+¿Cuánto tenemos?
+
+¿Dónde está?
+
+¿Quién lo tiene?
+
+¿De dónde vino?
+
+¿Cuándo salió?
+
+¿Cuándo debe volver?
+
+¿Qué queda disponible?»

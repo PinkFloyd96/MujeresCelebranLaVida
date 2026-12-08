@@ -1,0 +1,23 @@
+# Build outputs and local configuration
+**/target/
+**/build/
+**/.dart_tool/
+**/.idea/
+**/.vscode/
+**/.gradle/
+**/.flutter-plugins*
+**/local.properties
+**/uploads/
+**/logs/
+**/config.local.json
+**/.env
+**/*.log
+**/*.dump
+**/*.backup
+**/*.p12
+**/*.jks
+**/key.properties
+**/pubspec.lock.tmp
+**/runtime/
+**/dist/
+**/.DS_Store
